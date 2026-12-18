@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/textEditorSearchBar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="6dp"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="4dp">
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/textEditorSearchBox"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="@string/search"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:textColor="@color/primary_white"
+            android:textColorHint="@color/white_translucent"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/textEditorSearchPrevButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:tint="@color/primary_white"
+            app:srcCompat="@drawable/ic_keyboard_arrow_up_white"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/textEditorSearchNextButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:tint="@color/primary_white"
+            app:srcCompat="@drawable/ic_keyboard_arrow_down_white"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="4dp">
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/textEditorReplaceBox"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="@string/editor_replace_hint"
+            android:inputType="text"
+            android:maxLines="1"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:singleLine="true"
+            android:textColor="@color/primary_white"
+            android:textColorHint="@color/white_translucent"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/textEditorReplaceButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/editor_replace"
+            android:textColor="@color/primary_white"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/textEditorReplaceAllButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/editor_replace_all"
+            android:textColor="@color/primary_white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</LinearLayout>

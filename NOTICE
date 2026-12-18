@@ -1,0 +1,22 @@
+NekoFiles
+=========
+
+NekoFiles is a modified version of Amaze File Manager
+(https://github.com/TeamAmaze/AmazeFileManager), which is licensed under the
+GNU General Public License v3.0 or later (see LICENSE.txt).
+
+Original copyright and license notices are retained in the source files.
+
+Modifications made in this repository (2026):
+- Rebranded to NekoFiles (applicationId com.neko.files, launcher name and icons)
+- Modern UI refresh, drawer/settings redesign, multi-language strings (en, zh-CN, zh, zh-HK, zh-TW)
+- Built-in image/video/audio/PDF viewers and enhanced text editor (line numbers, syntax highlighting, find & replace)
+- Storage analyzer, cleanup advisor, duplicate finder, encrypted vault
+- Enhanced search with filters, content search and optional index
+- Archive compression enhancements (ZIP AES-256 encryption, split volumes, TAR family)
+- App permission viewer and XAPK/APKS/APKM split APK installation
+- Unified privileged access layer (Shizuku/Sui, Root, SAF fallback) and WebDAV support
+- LAN HTTP file transfer with QR discovery
+- Dual-pane file manager, custom quick-access icon library, SMB entry, pinch-to-toggle view
+- Per-category remembered default apps applied across the whole app
+- Logging system with credential redaction and export

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compress_formats">
+        <item>ZIP (.zip)</item>
+        <item>TAR (.tar)</item>
+        <item>TAR.GZ (.tar.gz)</item>
+        <item>TAR.BZ2 (.tar.bz2)</item>
+        <item>TAR.XZ (.tar.xz)</item>
+    </string-array>
+    <string-array name="compress_levels">
+        <item>快速（速度优先）</item>
+        <item>标准（推荐）</item>
+        <item>最大压缩（体积更小）</item>
+    </string-array>
+    <string-array name="compress_split_sizes">
+        <item>不分卷</item>
+        <item>5 MB</item>
+        <item>10 MB</item>
+        <item>50 MB</item>
+        <item>100 MB</item>
+        <item>200 MB</item>
+    </string-array>
+</resources>

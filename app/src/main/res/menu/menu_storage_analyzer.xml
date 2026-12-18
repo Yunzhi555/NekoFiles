@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_select"
+        android:title="@string/selection_enter"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_cleanup"
+        android:title="@string/cleanup_advisor_title"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_rescan"
+        android:title="@string/storage_menu_rescan"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_hidden_toggle"
+        android:checkable="true"
+        android:title="@string/storage_menu_hidden"
+        app:showAsAction="never" />
+</menu>

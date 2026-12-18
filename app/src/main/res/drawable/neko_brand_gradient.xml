@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 NekoFiles contributors.
+    This file is part of NekoFiles (based on Amaze File Manager), GPL-3.0-or-later.
+    品牌渐变横幅：珊瑚橙 → 靛蓝，用于关于页头部与悬浮窗标题栏。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="#FF7A59"
+        android:centerColor="#F55E7A"
+        android:endColor="#4C6DFF"
+        android:type="linear" />
+</shape>
