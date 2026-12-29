@@ -1365,8 +1365,8 @@ APK 檔案：%6$d 個
     <string name="dual_pane_folder">資料夾</string>
     <string name="neko_split_av">分離音訊／視訊</string>
     <string name="split_av_title">音訊與視訊分離</string>
-    <string name="split_av_message">從「%1$s」無損拆分音軌與畫面，不重新編碼，也不會更動原始檔案。</string>
-    <string name="split_av_mode_audio">擷取音訊（M4A）</string>
+    <string name="split_av_message">從「%1$s」分離音軌與畫面：音訊匯出為 MP3，畫面無損匯出為 MP4，不會更動原始檔案。</string>
+    <string name="split_av_mode_audio">擷取音訊（MP3）</string>
     <string name="split_av_mode_video">擷取無聲視訊（MP4）</string>
     <string name="split_av_mode_both">同時分離為音訊與視訊</string>
     <string name="split_av_start">開始分離</string>
@@ -1386,9 +1386,10 @@ APK 檔案：%6$d 個
     <string name="split_av_err_no_audio">此視訊不包含音軌，無法擷取音訊。</string>
     <string name="split_av_err_no_video">找不到可用的視訊畫面軌。</string>
     <string name="split_av_err_no_tracks">檔案中沒有可分離的音訊或視訊軌。</string>
-    <string name="split_av_err_unsupported">此檔案的容器或編碼不受系統支援，無法無損分離（可先轉換為 MP4 再試）。</string>
+    <string name="split_av_err_unsupported">此檔案的容器或編碼不受系統支援，無法分離（可先轉換為 MP4 再試）。</string>
     <string name="split_av_err_io">讀寫檔案失敗：%1$s</string>
     <string name="split_av_err_mux">寫入輸出檔案失敗，可能是編碼格式不受支援。</string>
     <string name="split_av_err_unknown">分離時發生未知錯誤。</string>
+    <string name="split_av_err_audio">音訊轉碼失敗，無法產生 MP3。</string>
 </resources>
 

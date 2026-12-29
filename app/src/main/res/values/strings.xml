@@ -1500,8 +1500,8 @@ Permissions: %7$d</string>
     <string name="dual_pane_folder">Folder</string>
     <string name="neko_split_av">Separate audio / video</string>
     <string name="split_av_title">Separate audio and video</string>
-    <string name="split_av_message">Losslessly split the audio and video tracks of \"%1$s\". Nothing is re-encoded and the original file is left untouched.</string>
-    <string name="split_av_mode_audio">Extract audio (M4A)</string>
+    <string name="split_av_message">Separate the audio and video tracks of \"%1$s\": audio is exported as MP3, video is copied losslessly as MP4. The original file is left untouched.</string>
+    <string name="split_av_mode_audio">Extract audio (MP3)</string>
     <string name="split_av_mode_video">Extract silent video (MP4)</string>
     <string name="split_av_mode_both">Separate into audio and video</string>
     <string name="split_av_start">Start</string>
@@ -1521,9 +1521,10 @@ Permissions: %7$d</string>
     <string name="split_av_err_no_audio">This video has no audio track.</string>
     <string name="split_av_err_no_video">No usable video track was found.</string>
     <string name="split_av_err_no_tracks">No audio or video tracks were found in this file.</string>
-    <string name="split_av_err_unsupported">This container or codec is not supported by the system, so it cannot be losslessly separated. Try converting it to MP4 first.</string>
+    <string name="split_av_err_unsupported">This container or codec is not supported by the system, so it cannot be separated. Try converting it to MP4 first.</string>
     <string name="split_av_err_io">Failed to read or write the file: %1$s</string>
     <string name="split_av_err_mux">Failed to write the output file. The codec may be unsupported.</string>
     <string name="split_av_err_unknown">Unknown error while separating.</string>
+    <string name="split_av_err_audio">Failed to convert the audio track to MP3.</string>
 </resources>
 

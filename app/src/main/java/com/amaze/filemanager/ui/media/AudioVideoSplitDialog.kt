@@ -229,6 +229,8 @@ object AudioVideoSplitDialog {
                 AvSplitException.Code.IO_ERROR ->
                     activity.getString(R.string.split_av_err_io, error.cause?.message ?: "")
                 AvSplitException.Code.MUX_FAILED -> activity.getString(R.string.split_av_err_mux)
+                AvSplitException.Code.AUDIO_FAILED ->
+                    activity.getString(R.string.split_av_err_audio)
                 AvSplitException.Code.CANCELLED -> activity.getString(R.string.split_av_cancelled)
             }
         AlertDialog.Builder(activity)

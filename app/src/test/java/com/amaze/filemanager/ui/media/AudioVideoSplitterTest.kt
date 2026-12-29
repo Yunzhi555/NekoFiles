@@ -32,18 +32,18 @@ class AudioVideoSplitterTest {
         }
         try {
             assertEquals(
-                "clip_audio.m4a",
-                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "m4a").name,
+                "clip_audio.mp3",
+                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "mp3").name,
             )
-            File(dir, "clip_audio.m4a").writeText("1")
+            File(dir, "clip_audio.mp3").writeText("1")
             assertEquals(
-                "clip_audio (1).m4a",
-                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "m4a").name,
+                "clip_audio (1).mp3",
+                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "mp3").name,
             )
-            File(dir, "clip_audio (1).m4a").writeText("2")
+            File(dir, "clip_audio (1).mp3").writeText("2")
             assertEquals(
-                "clip_audio (2).m4a",
-                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "m4a").name,
+                "clip_audio (2).mp3",
+                AudioVideoSplitter.uniqueOutputFile(dir, "clip", "_audio", "mp3").name,
             )
             assertEquals(
                 "clip_video.mp4",
