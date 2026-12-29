@@ -337,3 +337,6 @@ signing.properties
 # signing material
 *.jks
 *.keystore
+
+# prebuilt native libraries shipped with the app
+!app/src/main/jniLibs/**/*.so

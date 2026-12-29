@@ -30,8 +30,8 @@ android {
         applicationId "com.neko.files"
         minSdkVersion libs.versions.minSdk.get().toInteger()
         targetSdkVersion libs.versions.targetSdk.get().toInteger()
-        versionCode 31
-        versionName "1.1.1"
+        versionCode 32
+        versionName "1.1.2"
         multiDexEnabled true
 
         vectorDrawables.useSupportLibrary = true
@@ -250,8 +250,6 @@ dependencies {
     implementation libs.media3.ui
     implementation libs.nextlib.media3ext
 
-    // Pure-Java LAME port used to transcode extracted audio tracks to MP3
-    implementation 'de.sciss:jump3r:1.0.5'
 
     // Shizuku/Sui privileged access
     implementation libs.shizuku.api

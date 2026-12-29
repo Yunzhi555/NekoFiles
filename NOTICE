@@ -22,6 +22,7 @@ Modifications made in this repository (2026):
 - Logging system with credential redaction and export
 
 Third-party components:
-- jump3r (https://git.iem.at/sciss/jump3r), a pure-Java port of LAME,
-  licensed under LGPL-2.1-or-later, used by the audio/video separation
-  feature to encode extracted audio tracks to MP3.
+- LAME 3.100 (https://lame.sourceforge.io/), licensed under LGPL-2.0-or-later,
+  used by the audio/video separation feature to encode extracted audio
+  tracks to MP3. libmp3lame is compiled into libneko_lame.so (JNI wrapper
+  in app/src/main/jni/neko_lame) and dynamically linked by the app.
