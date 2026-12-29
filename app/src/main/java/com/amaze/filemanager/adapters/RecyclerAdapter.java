@@ -66,6 +66,7 @@ import com.amaze.filemanager.application.AppConfig;
 import com.amaze.filemanager.fileoperations.filesystem.OpenMode;
 import com.amaze.filemanager.filesystem.PasteHelper;
 import com.amaze.filemanager.filesystem.files.CryptUtil;
+import com.amaze.filemanager.filesystem.files.FileUtils;
 import com.amaze.filemanager.filesystem.files.sort.DirSortBy;
 import com.amaze.filemanager.ui.ItemPopupMenu;
 import com.amaze.filemanager.ui.activities.MainActivity;
@@ -1563,6 +1564,7 @@ public class RecyclerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolde
       popupMenu.getMenu().findItem(R.id.search_in_folder).setVisible(false);
       popupMenu.getMenu().findItem(R.id.compress).setVisible(true);
       popupMenu.getMenu().findItem(R.id.open_in_terminal).setVisible(false);
+      popupMenu.getMenu().findItem(R.id.split_av).setVisible(FileUtils.isVideoName(rowItem.title));
 
       if (description.endsWith(fileExtensionZip)
           || description.endsWith(fileExtensionJar)
@@ -1606,6 +1608,7 @@ public class RecyclerAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolde
       popupMenu.getMenu().findItem(R.id.share).setVisible(false);
       popupMenu.getMenu().findItem(R.id.ex).setVisible(false);
       popupMenu.getMenu().findItem(R.id.book).setVisible(false);
+      popupMenu.getMenu().findItem(R.id.split_av).setVisible(false);
       popupMenu.getMenu().findItem(R.id.restore).setVisible(true);
       popupMenu.getMenu().findItem(R.id.delete).setVisible(true);
     }

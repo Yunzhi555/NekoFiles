@@ -54,6 +54,10 @@
         android:id="@+id/share"
         android:title="@string/share" />
     <item
+        android:id="@+id/split_av"
+        android:title="@string/neko_split_av"
+        android:visible="false" />
+    <item
         android:id="@+id/ex"
         android:title="@string/extract"
         android:visible="false"/>

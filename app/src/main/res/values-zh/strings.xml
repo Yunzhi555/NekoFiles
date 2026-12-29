@@ -1363,5 +1363,32 @@ APK 文件：%6$d 个
     <string name="dual_pane_delete_confirm_title">删除所选项目？</string>
     <string name="dual_pane_delete_confirm_msg">将永久删除 %1$d 个项目。</string>
     <string name="dual_pane_folder">文件夹</string>
+    <string name="neko_split_av">分离音频/视频</string>
+    <string name="split_av_title">音视频分离</string>
+    <string name="split_av_message">从「%1$s」中无损拆分音轨与画面，不重新编码，也不会改动原文件。</string>
+    <string name="split_av_mode_audio">提取音频（M4A）</string>
+    <string name="split_av_mode_video">提取无声视频（MP4）</string>
+    <string name="split_av_mode_both">同时分离为音频和视频</string>
+    <string name="split_av_start">开始分离</string>
+    <string name="split_av_cancel">取消</string>
+    <string name="split_av_progress_title">正在分离…</string>
+    <string name="split_av_progress">已处理 %1$d%%</string>
+    <string name="split_av_done_title">分离完成</string>
+    <string name="split_av_done_message">已保存到当前文件夹：\n%1$s</string>
+    <string name="split_av_result_audio_line">音频：%1$s</string>
+    <string name="split_av_result_video_line">视频：%1$s</string>
+    <string name="split_av_play_audio">播放音频</string>
+    <string name="split_av_play_video">播放视频</string>
+    <string name="split_av_ok">好</string>
+    <string name="split_av_failed_title">分离失败</string>
+    <string name="split_av_cancelled">已取消分离</string>
+    <string name="split_av_err_source">找不到源文件，或所在文件夹不可写。</string>
+    <string name="split_av_err_no_audio">该视频不包含音轨，无法提取音频。</string>
+    <string name="split_av_err_no_video">未找到可用的视频画面轨。</string>
+    <string name="split_av_err_no_tracks">文件中没有可分离的音视频轨道。</string>
+    <string name="split_av_err_unsupported">该文件的容器或编码不受系统支持，无法无损分离（可先转换为 MP4 再试）。</string>
+    <string name="split_av_err_io">读写文件失败：%1$s</string>
+    <string name="split_av_err_mux">写入输出文件失败，可能是编码格式不受支持。</string>
+    <string name="split_av_err_unknown">分离时发生未知错误。</string>
 </resources>
 

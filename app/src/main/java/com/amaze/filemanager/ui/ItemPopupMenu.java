@@ -40,6 +40,7 @@ import com.amaze.filemanager.ui.dialogs.GeneralDialogCreation;
 import com.amaze.filemanager.ui.dialogs.OpenFolderInTerminalFragment;
 import com.amaze.filemanager.ui.fragments.MainFragment;
 import com.amaze.filemanager.ui.fragments.preferencefragments.PreferencesConstants;
+import com.amaze.filemanager.ui.media.AudioVideoSplitDialog;
 import com.amaze.filemanager.ui.provider.UtilitiesProvider;
 import com.amaze.filemanager.utils.DataUtils;
 
@@ -254,6 +255,15 @@ public class ItemPopupMenu extends PopupMenu implements PopupMenu.OnMenuItemClic
           mainActivity,
           rowItem.generateBaseFile(),
           mainActivity.getCurrentMainFragment().getMainFragmentViewModel().getCurrentPath());
+      return true;
+    } else if (item.getItemId() == R.id.split_av) {
+      File source = new File(rowItem.desc);
+      if (!source.isFile()) {
+        Toast.makeText(mainActivity, R.string.split_av_err_source, Toast.LENGTH_SHORT).show();
+      } else {
+        AudioVideoSplitDialog.INSTANCE.show(
+            mainActivity, source, () -> mainFragment.updateList(false));
+      }
       return true;
     } else if (item.getItemId() == R.id.return_select) {
       mainFragment.returnIntentResults(new HybridFileParcelable[] {rowItem.generateBaseFile()});

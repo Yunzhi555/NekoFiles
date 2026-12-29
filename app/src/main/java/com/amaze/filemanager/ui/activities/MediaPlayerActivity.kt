@@ -51,6 +51,7 @@ import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
 import com.amaze.filemanager.R
 import com.amaze.filemanager.filesystem.files.FileUtils
+import com.amaze.filemanager.ui.media.AudioVideoSplitDialog
 import com.amaze.filemanager.logging.LogTag
 import com.amaze.filemanager.logging.NekoLog
 import com.amaze.filemanager.ui.activities.superclasses.ThemedActivity
@@ -94,6 +95,7 @@ class MediaPlayerActivity : ThemedActivity() {
     private lateinit var speedButton: TextView
     private lateinit var aspectButton: ImageButton
     private lateinit var backButton: ImageButton
+    private lateinit var splitButton: ImageButton
     private lateinit var rotateButton: ImageButton
     private lateinit var osdView: TextView
     private lateinit var errorOverlay: LinearLayout
@@ -247,6 +249,7 @@ class MediaPlayerActivity : ThemedActivity() {
         speedButton = findViewById(R.id.media_speed)
         aspectButton = findViewById(R.id.media_aspect)
         backButton = findViewById(R.id.media_back)
+        splitButton = findViewById(R.id.media_split)
         rotateButton = findViewById(R.id.media_rotate)
         osdView = findViewById(R.id.media_osd)
         errorOverlay = findViewById(R.id.media_error_overlay)
@@ -335,6 +338,11 @@ class MediaPlayerActivity : ThemedActivity() {
             } else {
                 showOsd(getString(R.string.media_player_last))
             }
+        }
+        splitButton.setOnClickListener {
+            val entry = currentEntry() ?: return@setOnClickListener
+            val file = entry.file ?: return@setOnClickListener
+            AudioVideoSplitDialog.show(this, file)
         }
         rotateButton.setOnClickListener {
             val landscape =
@@ -658,6 +666,12 @@ class MediaPlayerActivity : ThemedActivity() {
         timeDuration.text = formatTime(0)
         titleView.text = entry.name
         audioTitle.text = entry.name
+        splitButton.visibility =
+            if (!entry.isAudio && entry.file != null && FileUtils.isVideoName(entry.name)) {
+                View.VISIBLE
+            } else {
+                View.GONE
+            }
         subtitleView.text =
             if (playlist.size > 1) {
                 getString(R.string.media_player_index, index + 1, playlist.size)
